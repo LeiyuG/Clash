@@ -90,6 +90,7 @@ payload:
   - DOMAIN-SUFFIX,riamoneytransfer.com
 
   # Satispay
+  - DOMAIN,8a3acaf99055.acee57a1.eu-west-1.token.awswaf.com
   - DOMAIN-SUFFIX,satispay.com
   - DOMAIN-KEYWORD,satispay
 
