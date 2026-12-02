@@ -89,6 +89,10 @@ payload:
   - DOMAIN,api.iterable.com
   - DOMAIN-SUFFIX,riamoneytransfer.com
 
+  # Satispay
+  - DOMAIN-SUFFIX,satispay.com
+  - DOMAIN-KEYWORD,satispay
+
   # Sendwave
   - DOMAIN-SUFFIX,sendwave.com
   - DOMAIN,lwvwkh-launches.appsflyersdk.com
