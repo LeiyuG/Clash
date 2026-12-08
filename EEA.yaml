@@ -58,6 +58,9 @@ payload:
   # Lava
   - DOMAIN-SUFFIX,lava.xyz
 
+  # Moneff
+  - DOMAIN-SUFFIX,moneff.com
+
   # Moneda
   - DOMAIN,pulse.walletconnect.org
   - DOMAIN,api-gateway-xi-nine.vercel.app
