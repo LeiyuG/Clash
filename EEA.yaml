@@ -131,6 +131,9 @@ payload:
   - DOMAIN-SUFFIX,akt.io
   - DOMAIN-SUFFIX,vancelian.com
 
+  # Worldremit
+  - DOMAIN-SUFFIX,worldremit.com
+
   # Yallo esim
   - DOMAIN-SUFFIX,yallo.ch
 
